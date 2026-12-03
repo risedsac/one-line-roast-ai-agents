@@ -1,0 +1,1 @@
+{"engines":{"node":">=22"},"license":"MIT","name":"one-line-roast-ai-agents","private":true,"scripts":{"start":"node main.ts","test":"node test.mjs"},"type":"module","version":"1.0.0"}
